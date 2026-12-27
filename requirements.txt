@@ -1,0 +1,23 @@
+# Libraries imported by the original Colab notebook.
+# That session did not record package versions, so this file is not a tested lockfile.
+#
+# Evidence that does exist:
+# - A Hugging Face warning in the original notebook referenced
+#   /usr/local/lib/python3.13/dist-packages, so the Colab runtime was Python 3.13.
+#   The minor release was not recorded.
+# - The Qwen2.5-3B-Instruct model card says transformers older than 4.37.0
+#   raise KeyError: 'qwen2'. That upstream statement was not re-tested here.
+#
+# Install with: python -m pip install -r requirements.txt
+
+numpy
+torch
+transformers
+accelerate
+sentence-transformers
+faiss-cpu
+pypdf
+gradio
+
+# Local Jupyter Notebook launcher
+notebook

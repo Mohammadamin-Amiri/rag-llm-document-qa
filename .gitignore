@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local model and retrieval caches
+.cache/
+hf_cache/
+models/
+*.faiss
+*.index
+.gradio/
+
+# Knowledge-base PDFs are obtained by the user and are not part of this repository.
+data/*.pdf
+*.pdf
+
+# Model weights and exported models at any depth
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+*.onnx
